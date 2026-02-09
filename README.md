@@ -1,71 +1,86 @@
-# agent-mode README
+# Agent Mode
 
-This is the README for your extension "agent-mode". After writing up a brief description, we recommend including the following sections.
+Transform VSCode forks into agents - providing Cursor-style agent mode functionality with support for VS Code, Kiro, and Antigravity.
+
+## Overview
+
+Agent Mode is a VSCode extension that brings autonomous AI-powered coding assistance to VSCode and its forks (Cursor, Kiro, Antigravity). It provides a full-width agent interface with hot key support for quick actions.
 
 ## Features
 
-Describe specific features of your extension including screenshots of your extension in action. Image paths are relative to this README file.
+### Planned Features
 
-For example if there is an image subfolder under your extension project workspace:
-
-\!\[feature X\]\(images/feature-x.png\)
-
-> Tip: Many popular extensions utilize animations. This is an excellent way to show off your extension! We recommend short, focused animations that are easy to follow.
+- **Editor Detection**: Automatically detect which VSCode fork is running (Cursor, Kiro, Antigravity)
+- **Full-Width Agent UI**: Immersive agent interface that spans the entire editor width
+- **Chrome Toggle**: Hide top and left chrome for distraction-free agent mode
+- **Hot Key System**: Quick keyboard shortcuts for common actions
+  - Save hot key
+  - Trust hot key
+  - Run hot key
+- **Multi-Editor Support**: Works across VS Code, Kiro, Cursor, and Antigravity
 
 ## Requirements
 
-If you have any requirements or dependencies, add a section describing those and how to install and configure them.
+- VSCode 1.85.0 or higher (or compatible fork)
+- Bun (for development)
+
+## Installation
+
+### From Source
+
+1. Clone the repository
+2. Install dependencies: `bun install`
+3. Compile: `bun run compile`
+4. Press F5 to run in Extension Development Host
+
+## Development
+
+See [DEVELOPMENT.md](DEVELOPMENT.md) for detailed development instructions.
+
+### Quick Start
+
+```bash
+# Install dependencies
+bun install
+
+# Compile
+bun run compile
+
+# Watch mode
+bun run watch
+
+# Run tests
+bun run test
+```
+
+### Code Style
+
+- TypeScript strict mode
+- Single quotes, no semicolons
+- Functional patterns preferred
 
 ## Extension Settings
 
-Include if your extension adds any VS Code settings through the `contributes.configuration` extension point.
+This extension will contribute the following settings:
 
-For example:
-
-This extension contributes the following settings:
-
-* `myExtension.enable`: Enable/disable this extension.
-* `myExtension.thing`: Set to `blah` to do something.
+* `agentMode.enable`: Enable/disable Agent Mode
+- agentMode.hideChrome: Enable/disable Visible chrome (side bar top ui)
+* `agentMode.hotkeys`: Configure hot key bindings
 
 ## Known Issues
 
-Calling out known issues can help limit users opening duplicate issues against your extension.
+This is an early development version. See [plan/plan.md](plan/plan.md) for the implementation roadmap.
 
 ## Release Notes
 
-Users appreciate release notes as you update your extension.
+### 0.0.1
 
-### 1.0.0
+Initial development version with basic extension structure.
 
-Initial release of ...
+## Contributing
 
-### 1.0.1
+See [plan/plan.md](plan/plan.md) for the current development plan and task list.
 
-Fixed issue #.
+## License
 
-### 1.1.0
-
-Added features X, Y, and Z.
-
----
-
-## Following extension guidelines
-
-Ensure that you've read through the extensions guidelines and follow the best practices for creating your extension.
-
-* [Extension Guidelines](https://code.visualstudio.com/api/references/extension-guidelines)
-
-## Working with Markdown
-
-You can author your README using Visual Studio Code. Here are some useful editor keyboard shortcuts:
-
-* Split the editor (`Cmd+\` on macOS or `Ctrl+\` on Windows and Linux).
-* Toggle preview (`Shift+Cmd+V` on macOS or `Shift+Ctrl+V` on Windows and Linux).
-* Press `Ctrl+Space` (Windows, Linux, macOS) to see a list of Markdown snippets.
-
-## For more information
-
-* [Visual Studio Code's Markdown Support](http://code.visualstudio.com/docs/languages/markdown)
-* [Markdown Syntax Reference](https://help.github.com/articles/markdown-basics/)
-
-**Enjoy!**
+TBD
