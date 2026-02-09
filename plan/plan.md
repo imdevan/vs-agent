@@ -15,7 +15,8 @@ Extension that transforms VSCode forks into agents - providing cursor agent mode
   - [ ] 0.1 boilerplate code
     - [x] 0.1.a check online for resonable boilerplate or recommended starting places
     - [x] 0.1.b put findings in plan/findings.md
-  - [ ] 0.2 run in editor
+  - [x] 0.2 generate boilerplate
+  - [ ] 0.3 run in editor
 
 - [ ] 1. Core Agent Features
   - [ ] 1.1 Detect editor

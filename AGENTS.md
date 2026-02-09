@@ -1,4 +1,4 @@
-use bun.
+use bun. and bunx respectively.
  
 ## Code style
 - TypeScript strict mode
